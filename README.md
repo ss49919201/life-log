@@ -11,7 +11,7 @@
 ## ローカル実行
 
 ```sh
-go run .            # PORT 未指定時は :8080
+go run ./cmd/server          # PORT 未指定時は :8080
 curl localhost:8080/health
 ```
 
